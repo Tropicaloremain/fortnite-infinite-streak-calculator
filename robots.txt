@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tropicaloremain.github.io/fortnite-infinite-streak-calculator/sitemap.xml
